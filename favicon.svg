@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Renovation and Handyman">
+  <rect width="64" height="64" rx="12" fill="#101211"/>
+  <path d="M10 30 32 12l22 18v23H38V38H26v15H10Z" fill="none" stroke="#D7BD91" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M6 31 32 9l26 22" fill="none" stroke="#F2F0EB" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

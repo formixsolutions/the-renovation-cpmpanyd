@@ -1,0 +1,37 @@
+RENOVATION & HANDYMAN — SEO IMPLEMENTATION NOTES
+
+Package contents
+- Updated index.html metadata, canonical, social metadata and JSON-LD business markup.
+- Local service-area wording for Cheras and Selangor.
+- Removed unverified numeric business claims and placeholder-style testimonials.
+- Reframed the stock-photo gallery as renovation inspiration and disclosed that images are illustrative.
+- Descriptive image ALT text, intrinsic dimensions, WebP variants and lazy loading for below-the-fold images.
+- Updated hero background to WebP and added a preload hint.
+- Fixed optional-element JavaScript errors and removed the non-functional contact-form handler.
+- Added robots.txt, sitemap.xml, favicon.svg and a simple 404.html.
+- Added direct telephone/email links and service-section anchor links.
+
+Before publishing
+1. IMPORTANT: The supplied source ZIP may not be the latest deployed version. The live homepage was observed with different headline/content and an additional phone number. Compare this package with the latest production source before replacing live files.
+2. Upload the CONTENTS of the Project folder to the website document root (unless your host is specifically configured to serve the Project folder).
+3. Confirm the official business name, correct public contact number(s), business email and whether a public customer-facing address should be shown. The schema intentionally omits a street address and opening hours because these details were not confirmed.
+4. Confirm business statistics before adding any numeric claims. Add only genuine customer reviews with permission and verifiable sources.
+5. Replace stock images with genuine project photos when available, with customer permission. Do not label stock imagery as completed company work.
+6. This is a single-page site. The sitemap currently lists the homepage only. Dedicated service pages should be written with unique, accurate information before adding them to the sitemap; anchor links do not count as separate indexable pages.
+
+External SEO actions that cannot be completed from the ZIP alone
+- Verify the domain in Google Search Console and submit /sitemap.xml.
+- Verify and optimise the Google Business Profile, including the correct business name, category, service area, contact details and real photos.
+- Check indexing, mobile usability, Core Web Vitals, HTTPS, redirects, caching and server compression after deployment.
+- Build legitimate local citations and relevant links; do not buy spam links.
+- Set up analytics and conversion tracking only with the owner's account and consent.
+
+No ranking, traffic or indexing result is guaranteed by code changes alone.
+
+
+PREMIUM VISUAL UPDATE
+- Homepage hero now uses the supplied contemporary house exterior image.
+- Supplied before/after composites were cropped to show only the finished (after) portions.
+- Gallery heading and captions identify images as design inspiration, not verified company projects.
+- Uploaded reference visuals were converted to optimized WebP assets and added under images/.
+- Review image licensing/usage rights before publishing. Stock/reference images should not be presented as the company's own completed work.
